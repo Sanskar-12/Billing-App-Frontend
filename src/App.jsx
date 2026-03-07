@@ -10,6 +10,7 @@ import { Toaster } from "react-hot-toast";
 import Login from "./pages/Login/Login";
 import OrderHistory from "./pages/OrderHistory/OrderHistory";
 import { AppContext } from "./context/AppContext";
+import { Analytics } from "@vercel/analytics/next";
 
 const App = () => {
   const location = useLocation();
@@ -38,6 +39,7 @@ const App = () => {
   return (
     <div>
       {location.pathname !== "/login" && <Menubar />}
+      <Analytics />
       <Toaster />
       <Routes>
         <Route path="/dashboard" element={<Dashboard />} />
