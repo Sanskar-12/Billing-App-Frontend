@@ -10,7 +10,7 @@ import { Toaster } from "react-hot-toast";
 import Login from "./pages/Login/Login";
 import OrderHistory from "./pages/OrderHistory/OrderHistory";
 import { AppContext } from "./context/AppContext";
-import { Analytics } from "@vercel/analytics/next";
+import { Analytics } from "@vercel/analytics/react";
 
 const App = () => {
   const location = useLocation();
